@@ -1,53 +1,51 @@
-# Contact Manager API
+# 📞 Contact Manager API
 
-Простое API для управления контактами (телефонная книга).
+A clean and simple REST API for managing a phone book and organizing contacts, built with asynchronous Python.
 
-## 🛠 Технологии
-- FastAPI
-- SQLAlchemy 2.0 (асинхронный)
-- SQLite
-- Pydantic
+---
 
-## 📋 Функционал
-- ✅ Создание контакта
-- ✅ Просмотр всех контактов
-- ✅ Просмотр одного контакта
-- ✅ Полное обновление контакта
-- ✅ Отметка "избранное"
-- ✅ Удаление контакта
-- ✅ Поиск по имени
+## 🛠 Tech Stack
 
-## 🚀 Установка и запуск
+* **Framework:** FastAPI
+* **ORM:** SQLAlchemy 2.0 (Async)
+* **Database:** SQLite
+* **Data Validation:** Pydantic
 
-### 1. Клонировать репозиторий
-    git clone https://github.com/Ashkelon1337/contact-manager.git
-    cd contact-manager
-### 2. Создать виртуальное окружение
-    Windows
+---
+
+## 📌 Features
+
+* ✅ **Create Contact:** Add new entries with names, phone numbers, and details.
+* ✅ **Get All Contacts:** Retrieve your entire phone book.
+* ✅ **Get Contact by ID:** Fetch detailed information for a specific contact.
+* ✅ **Update Contact:** Perform a full update on an existing contact's details.
+* ✅ **Toggle Favorite Status:** Mark important contacts as favorites.
+* ✅ **Delete Contact:** Permanently remove a contact from the database.
+* ✅ **Search Functionality:** Easily look up contacts by name.
+
+---
+
+## 🚀 Installation & Setup
+
+1. **Clone the repository and navigate to the project directory:**
+   ```bash
+   git clone [https://github.com/Ashkelon1337/contact-manager.git](https://github.com/Ashkelon1337/contact-manager.git)
+   cd contact-manager
+   ```
+2. **Create and activate a virtual environment:**
+    ```bash
+    # On Windows    
     python -m venv venv
     venv\Scripts\activate
-
-    Linux/Mac
+    
+    # On Linux/macOS
     python3 -m venv venv
     source venv/bin/activate
-### 3. Установить зависимости
-    pip install -r requirements.txt
-### 4. Запустить сервер
-    python main.py
-### 5. Открыть документацию
-    http://127.0.0.1:8000/docs
-# 📚 Эндпоинты
-## POST	
-    /contacts	Создать контакт
-## GET	
-    /contacts	Все контакты
-## GET
-    /contacts/{id}	Контакт по ID
-## PUT	
-    /contacts/{id}	Полное обновление
-## PATCH
-    /contacts/{id}/favorite	Переключить избранное
-## DELETE	
-    /contacts/{id}	Удалить контакт
-## GET
-    /contacts/search/?q=текст	Поиск по имени
+    ```
+3. **Install the required dependencies:**
+    ```bash pip install -r requirements.txt```
+4. **Start the FastAPI development server:**
+   ```bash python main.py```
+Explore the API Interactively:
+Once the server is running, open your browser and navigate to the interactive Swagger UI to test the endpoints:
+👉 http://127.0.0.1:8000/docs
